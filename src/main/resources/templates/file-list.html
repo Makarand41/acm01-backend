@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Uploaded Files</title>
+</head>
+<body>
+  <h1>Uploaded Files</h1>
+  <a href="/upload">Upload New File</a>
+
+  <ul>
+    <li th:each="file : ${files}">
+      <span th:text="${file.fileName}">FileName</span> |
+      <span th:text="${file.contentType}">ContentType</span> |
+      <span th:text="${file.size}">Size</span> bytes |
+      <span th:text="${file.uploadTime}">UploadTime</span>
+    </li>
+  </ul>
+</body>
+</html>
